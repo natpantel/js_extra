@@ -1,0 +1,16 @@
+.buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+button {
+    background: grey;
+    padding: 15px;
+    color: white;
+    border: lightgray;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
