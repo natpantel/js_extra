@@ -1,0 +1,17 @@
+{
+  "name": "15-build",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "rollup index.js --file bundle.js --format iife",
+    "start": "live-server"
+  },
+  "dependencies": {
+    "live-server": "^1.2.2",
+    "rollup": "^4.62.4"
+  }
+}
